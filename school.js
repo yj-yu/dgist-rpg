@@ -116,6 +116,26 @@ window.SCHOOL = {
    "kind": "lab",
    "goal": 4,
    "xp": 120
+  },
+  {
+   "id": "village",
+   "t": [
+    "비슬빌리지 다섯 동 돌기",
+    "Walk past five Biseul Village buildings"
+   ],
+   "rx": "비슬빌리지",
+   "goal": 5,
+   "xp": 70
+  },
+  {
+   "id": "startup",
+   "t": [
+    "산학협력관과 창업지원센터 들르기",
+    "Visit the industry collaboration hall and the startup center"
+   ],
+   "rx": "산학협력관|창업지원센터",
+   "goal": 2,
+   "xp": 60
   }
  ],
  "testBuilding": "학술정보관",
