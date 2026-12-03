@@ -237,3 +237,5 @@ window.SCHOOL.landmarks = [
  {"id": "gate", "kind": "gate", "style": "arch", "at": [236, 500], "name": ["DGIST 정문", "DGIST Main Gate"], "plate": ["DGIST", "DGIST"], "about": ["DGIST 정문. 학교 이름판 아래로 오늘도 많은 사람이 드나들어요.", "DGIST Main Gate. Plenty of people pass under the school sign every day."]},
  {"id": "compass", "kind": "sculpture", "at": [193.2, 519.8], "name": ["나침반 조형물", "Compass Monument"], "about": ["정문 옆 나침반 조형물. 연구의 방향을 잡으라는 뜻이 담겼어요.", "The compass monument by the main gate, a reminder to find your research direction."], "style": "ring", "h": 6}
 ];
+// 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
+window.SCHOOL.menu = [["납작만두", "Flat dumplings (Daegu style)", "🥟", 1.15, 120], ["찜갈비", "Spicy braised short ribs", "🍖", 1.15, 150]];
