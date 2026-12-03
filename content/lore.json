@@ -1,0 +1,27 @@
+{
+ "note": "학교마다 다른 걷는 사람 대사. talk은 아무 데서나, near는 rx에 맞는 건물이 120m 안에 있을 때. 공개 자료 바탕, 실존 인물 이름 금지.",
+ "talk": [
+  {"t": "비슬산이 뒤에 버티고 있어서 길 잃어도 방향은 금방 찾아요.", "en": "Biseulsan stands right behind campus, so even if I get lost I find my bearings fast."},
+  {"t": "비 오는 날에도 컨실리언스홀 안으로만 다니면 거의 안 젖어요.", "en": "On rainy days, if I stick to inside Consilience Hall, I barely get wet."},
+  {"t": "다들 기초학부로 같이 시작해서 동기 얼굴을 거의 다 알아요.", "en": "We all start together in the School of Undergraduate Studies, so I know almost every classmate's face."},
+  {"t": "D-RUNNER 날엔 평소 안 뛰던 사람들도 운동화를 꺼내요.", "en": "On D-RUNNER day even people who never run dig out their sneakers."},
+  {"t": "MIREBraiN, 머리글자 외우느라 처음에 좀 고생했어요.", "en": "MIREBraiN. Memorizing what each letter stood for took me a while."},
+  {"t": "낙동강 쪽으로 자전거 타고 나가면 바람이 시원해요.", "en": "Bike out toward the Nakdong River and the breeze is great."},
+  {"t": "대구 여름은 정말 덥다고들 하는데, 와 보니 실감이 나요.", "en": "Everyone says Daegu summers are brutal. Now that I'm here, I believe them."},
+  {"t": "테크노폴리스 쪽 새 동네가 해마다 조금씩 커지는 게 보여요.", "en": "You can watch the new Technopolis neighborhood grow a little every year."},
+  {"t": "학부생도 연구실에 일찍 들어가요. 저도 1학년 때부터 기웃거렸어요.", "en": "Undergrads get into labs early here. I started hanging around one in first year."},
+  {"t": "캠퍼스가 비교적 새 거라 건물이 다 깔끔해요. 대신 그늘이 좀 아쉬워요.", "en": "The campus is fairly new, so everything's tidy. Shade is a bit scarce though."},
+  {"t": "대구 시내 나가는 날은 버스 시간 맞추는 게 첫 번째 미션이에요.", "en": "Going into central Daegu, the first mission is catching the right bus."},
+  {"t": "파랑과 회색이 학교 색이라 굿즈가 다 차분해 보여요.", "en": "The school colors are blue and gray, so all the merch looks calm."},
+  {"t": "가을이 되면 비슬산 단풍이 창밖으로 보여서 공부하다 자꾸 멈춰요.", "en": "In autumn the Biseulsan foliage shows through the window and I keep stopping to look."},
+  {"t": "연구소로 먼저 시작한 학교라 그런지 실험실 분위기가 진해요.", "en": "Maybe because it started as a research institute, the lab culture runs deep."}
+ ],
+ "near": [
+  {"rx": "컨실리언스홀", "t": "컨실리언스홀 끝에서 끝까지 걸으면 그게 오늘 운동이에요.", "en": "Walking Consilience Hall from one end to the other counts as today's workout."},
+  {"rx": "컨실리언스홀", "t": "점심엔 2층 식당으로 사람들이 다 모여요. 편의점도 같은 층이라 편해요.", "en": "At lunch everyone heads to the 2nd floor cafeteria. The convenience store is on the same floor, which helps."},
+  {"rx": "학술정보관", "t": "학술정보관 가운데 뚫린 데를 올려다보면 뫼비우스 띠 안에 있는 기분이에요.", "en": "Look up through the library atrium and it feels like being inside a Möbius strip."},
+  {"rx": "스포츠센터", "t": "스포츠센터에 스쿼시장이 있어서 스트레스 풀기 딱 좋아요.", "en": "The Sports Complex has squash courts. Perfect for working off stress."},
+  {"rx": "비슬빌리지|학생 생활관", "t": "생활관 창문으로 비슬산이 보여요. 아침마다 날씨를 산으로 확인해요.", "en": "I can see Biseulsan from my dorm window. I check the weather by the mountain each morning."},
+  {"rx": "창업지원센터|산학협력관", "t": "창업 준비하는 선배들 보면 저도 아이디어 노트를 다시 펴게 돼요.", "en": "Seeing seniors work on startups makes me open my idea notebook again."}
+ ]
+}
