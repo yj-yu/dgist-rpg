@@ -16,3 +16,4 @@
 | 컨실리언스홀 DNA 모양, 3개 층 개방, 투명 천장, 대구시 건축상 공공 부문 은상, 비슬산 지형 | 대학저널 「융복합 철학이 담긴 DGIST 캠퍼스」 https://dhnews.co.kr/news/view/179514396684585 |
 | 학교 색 파랑, 회색 | 영어 위키백과 「Daegu Gyeongbuk Institute of Science and Technology」 https://en.wikipedia.org/wiki/Daegu_Gyeongbuk_Institute_of_Science_and_Technology |
 | DGIF 2012년 시작, 1, 2회 엑스코, 2014년 3회 학사 캠퍼스 | 한국어 위키백과 「대구경북과학기술원」 https://ko.wikipedia.org/wiki/대구경북과학기술원 |
+| 2026년 DGDG 페스티벌(5월 15일, 학생회), 게임 속 이달의 행사 | https://dgistdna.com/1108 |
