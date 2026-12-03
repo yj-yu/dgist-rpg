@@ -11,3 +11,8 @@
 | 학술정보관 뫼비우스 띠 모양, 1~6층 아트리움, 지열 냉난방 | DGIST 국제 구성원 안내(위 주소) |
 | 스포츠센터 시설, D-RUNNER | DGIST 국제 구성원 안내(위 주소) |
 | 건물, 길, 명소 이름과 위치 | OpenStreetMap(© OpenStreetMap contributors, ODbL). 정문 나침반 조형물, 시간의 공원, 상동지, Big tree zone, 축구장은 OSM 이름 그대로 |
+| 2004 국가 연구소 출범(2003 DGIST법), 2008 법 개정으로 학위 과정, 첫 졸업 2013 | 아시아리서치뉴스 「DGIST 20주년」 https://www.asiaresearchnews.com/node/20441 |
+| 대학원 6개 전공 MIREBraiN | DGIST 학술정보관 큐레이션 https://curation.dgist.ac.kr/curation/m/529 |
+| 컨실리언스홀 DNA 모양, 3개 층 개방, 투명 천장, 대구시 건축상 공공 부문 은상, 비슬산 지형 | 대학저널 「융복합 철학이 담긴 DGIST 캠퍼스」 https://dhnews.co.kr/news/view/179514396684585 |
+| 학교 색 파랑, 회색 | 영어 위키백과 「Daegu Gyeongbuk Institute of Science and Technology」 https://en.wikipedia.org/wiki/Daegu_Gyeongbuk_Institute_of_Science_and_Technology |
+| DGIF 2012년 시작, 1, 2회 엑스코, 2014년 3회 학사 캠퍼스 | 한국어 위키백과 「대구경북과학기술원」 https://ko.wikipedia.org/wiki/대구경북과학기술원 |
