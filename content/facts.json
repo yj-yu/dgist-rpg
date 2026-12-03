@@ -2,12 +2,44 @@
  "note": "공개 자료로 확인한 사실만. 실존 인물 이름 금지. 출처는 docs/CONTENT.md. 각 항목에 en.",
  "facts": [
   {
-   "t": "대구경북과학기술원은 대구 달성군 현풍읍에 있다.",
-   "en": "Daegu Gyeongbuk Institute of Science and Technology is in Hyeonpung-eup, Dalseong County, Daegu."
+   "t": "DGIST는 대구 달성군 현풍읍, 테크노폴리스 안에 있다. 비슬산과 낙동강이 가깝다.",
+   "en": "DGIST sits in Hyeonpung-eup, Dalseong County, Daegu, inside Technopolis. Biseulsan and the Nakdong River are close by."
   },
   {
-   "t": "대구 테크노폴리스 안에 있는 과학기술원이다.",
-   "en": "A science and technology institute inside Daegu Technopolis."
+   "t": "학사 캠퍼스 공사는 2010년 마지막 날 시작해 2014년 6월에 준공식을 열었다.",
+   "en": "Construction of the academic campus began on the last day of 2010, and the completion ceremony was held in June 2014."
+  },
+  {
+   "t": "대학원은 2011년, 학부는 2014년에 첫 학생을 받았다.",
+   "en": "The graduate school took its first students in 2011 and the undergraduate college in 2014."
+  },
+  {
+   "t": "컨실리언스홀(E7)은 길이가 310m나 되는 건물로, 학과 건물들을 하나로 잇는다.",
+   "en": "Consilience Hall (E7) is 310 m long and links the department buildings together."
+  },
+  {
+   "t": "학생식당은 컨실리언스홀 2층에 있고, 같은 층에 편의점과 문구점도 있다.",
+   "en": "The student cafeteria is on the 2nd floor of Consilience Hall, along with a convenience store and a stationery shop."
+  },
+  {
+   "t": "학술정보관(E8)은 뫼비우스의 띠를 닮은 건물로, 1층부터 6층까지 가운데가 뚫려 있고 지열로 냉난방을 한다.",
+   "en": "The library (E8) is shaped like a Möbius strip, with an atrium from the 1st to the 6th floor and geothermal heating and cooling."
+  },
+  {
+   "t": "준공 당시 캠퍼스 땅은 약 49만㎡, 건물은 24개 동이었다.",
+   "en": "At completion the campus covered about 491,000 m² with 24 buildings."
+  },
+  {
+   "t": "스포츠센터에는 수영장, 스쿼시장, 테니스장, 실내 체육관이 있다.",
+   "en": "The Sports Complex has a pool, squash courts, tennis courts and an indoor gym."
+  },
+  {
+   "t": "학부생은 학과 구분 없이 기초학부로 들어와 함께 기초 과목을 배운다.",
+   "en": "Undergraduates enter a single School of Undergraduate Studies without a major and take the basics together."
+  },
+  {
+   "t": "캠퍼스를 달리는 마라톤 행사 D-RUNNER가 열린다.",
+   "en": "DGIST holds D-RUNNER, a marathon run around campus."
   }
  ],
  "kind": {

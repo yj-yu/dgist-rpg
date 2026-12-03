@@ -1,64 +1,79 @@
 {
- "note": "공용 뼈대 역할. 실제 캠퍼스 지도를 맞출 때 학교 명소와 건물 이름으로 바꾼다. 실존 인물 이름 금지.",
+ "note": "DGIST 현풍캠퍼스 명소와 역할. 명소 좌표는 OSM 이름(area)으로 찾는다. 실존 인물 이름 금지.",
  "spots": [
   {
    "id": "gate",
-   "n": "정문",
-   "r": 24,
-   "d": "학교로 들어서는 첫 문. 여기서부터 캠퍼스 여행이 시작된다.",
+   "n": "정문 나침반 조형물",
+   "r": 26,
+   "d": "정문 앞 회전 길목에 선 나침반 모양 조형물. 방향을 잃으면 여기서 다시 시작한다.",
    "en": {
-    "n": "Main Gate",
-    "d": "The first gate into school. The campus trip starts here."
+    "n": "Main Gate Compass",
+    "d": "A compass-shaped monument at the main gate. Lost your bearings? Start again here."
    },
    "c": [
-    324,
-    588
+    195,
+    522
    ]
   },
   {
    "id": "pond",
-   "n": "캠퍼스 연못",
-   "r": 28,
-   "d": "캠퍼스 한가운데 물가. 벤치는 늘 누군가 차지하고 있다.",
+   "n": "시간의 공원",
+   "r": 30,
+   "d": "컨실리언스홀과 학술정보관 사이 물길 옆 공원. 실험 돌려 놓고 기다리는 사람이 많다.",
    "en": {
-    "n": "Campus Pond",
-    "d": "Water in the middle of campus. Someone always has the benches."
+    "n": "Park of Time",
+    "d": "A park along the water channel between Consilience Hall and the library. Popular with people waiting on an experiment."
    },
    "c": [
-    150,
-    -60
+    -56,
+    -93
    ],
-   "area": "일청담"
+   "area": "디지스트 시간의 공원"
   },
   {
    "id": "field",
-   "n": "대운동장",
+   "n": "축구장",
    "r": 40,
-   "d": "체육대회 날이면 학과 깃발이 줄지어 서는 운동장.",
+   "d": "스포츠센터 옆 축구장. 저녁이면 연구실 대항 경기가 열린다.",
    "en": {
-    "n": "Main Field",
-    "d": "On sports day, department flags line up along this field."
+    "n": "Soccer Field",
+    "d": "The soccer field next to the Sports Complex. Lab-versus-lab matches happen in the evening."
    },
    "c": [
-    0,
-    0
+    448,
+    467
    ],
-   "area": "대운동장 (Main Playground)"
+   "area": "디지스트 축구장"
   },
   {
    "id": "park",
-   "n": "잔디 광장",
-   "r": 30,
-   "d": "잔디밭과 나무 그늘. 점심 먹고 잠깐 눕기 좋은 곳.",
+   "n": "큰 나무 쉼터",
+   "r": 26,
+   "d": "후문 앞 큰 나무 그늘. 택배 기다리며 앉아 있기 좋다.",
    "en": {
-    "n": "The Lawn",
-    "d": "Lawn and shade trees. A good place for a short lie-down after lunch."
+    "n": "Big Tree Rest",
+    "d": "Shade under the big tree by the back gate. A good place to sit and wait for a parcel."
    },
    "c": [
-    0,
-    0
+    -89,
+    239
    ],
-   "area": "KNU 센트럴파크"
+   "area": "Big tree zone"
+  },
+  {
+   "id": "lake",
+   "n": "상동지",
+   "r": 34,
+   "d": "캠퍼스 북쪽 산자락 아래 저수지. 바람이 불면 물결이 연구동 쪽으로 밀려간다.",
+   "en": {
+    "n": "Sangdongji Reservoir",
+    "d": "A reservoir under the hills north of campus. When the wind blows, ripples drift toward the research buildings."
+   },
+   "c": [
+    259,
+    -380
+   ],
+   "area": "상동지"
   }
  ],
  "roles": [
@@ -66,67 +81,67 @@
    "id": "fresh",
    "icon": "🎒",
    "n": "새내기",
-   "d": "입학 첫 주. DGIST 캠퍼스를 익힌다.",
+   "d": "입학 첫 주. 학과 구분 없이 들어와 캠퍼스를 익힌다.",
    "color": "#1a5fb4",
    "xp": 150,
    "en": {
     "n": "Freshman",
-    "d": "Your first week. Learn the DGIST campus."
+    "d": "Your first week. Everyone starts without a major here. Learn the campus."
    },
    "steps": [
     {
      "spot": "gate",
      "t": "정문에서 출발하기",
-     "say": "입학 첫 주. 오늘은 지도 앱 없이 걸어 보기로 한다.",
+     "say": "나침반 조형물 앞. 오늘은 지도 앱 없이 걸어 보기로 한다.",
      "en": {
       "t": "Start at the Main Gate",
-      "say": "First week of school. Today you try walking without a map app."
+      "say": "At the compass monument. Today you try walking without a map app."
      }
     },
     {
-     "b": "본관",
-     "t": "본관에서 학생증 받기(E)",
-     "say": "창구 앞 줄이 길다. 직원분이 하나하나 웃으며 사진을 확인해 준다.",
+     "b": "컨실리언스홀과 학과동",
+     "t": "컨실리언스홀에서 첫 수업 듣기(E)",
+     "say": "복도가 끝없이 이어진다. 강의실 번호를 세다가 한 번 지나쳤다.",
      "en": {
-      "t": "Pick up your student ID at the main building (E)",
-      "say": "The line is long. The staff check each photo with a smile."
+      "t": "Attend your first class at Consilience Hall (E)",
+      "say": "The hallway goes on and on. You lose count of room numbers and walk past once."
      }
     },
     {
      "spot": "pond",
-     "t": "캠퍼스 연못에서 잠깐 쉬기",
-     "say": "벤치에 앉아 받은 동아리 전단을 한 장씩 넘겨 본다.",
+     "t": "시간의 공원에서 잠깐 쉬기",
+     "say": "물길 옆 벤치에서 받은 동아리 전단을 한 장씩 넘겨 본다.",
      "en": {
-      "t": "Take a break at the campus pond",
-      "say": "On a bench you flip through the club flyers you collected."
+      "t": "Take a break at the Park of Time",
+      "say": "On a bench by the water you flip through club flyers."
      }
     },
     {
-     "spot": "park",
-     "t": "잔디 광장에서 동기 만나기",
-     "say": "처음 보는 얼굴인데 같은 수업을 듣는다. 이름을 주고받는다.",
+     "b": "학생 생활관",
+     "t": "생활관으로 돌아가기(E)",
+     "say": "룸메이트가 벌써 책상에 모니터를 두 대 세팅해 두었다.",
      "en": {
-      "t": "Meet classmates on the lawn",
-      "say": "New faces, same classes. You trade names."
+      "t": "Head back to the dorm (E)",
+      "say": "Your roommate already set up two monitors on the desk."
      }
     }
    ]
   },
   {
    "id": "grad",
-   "icon": "🔬",
+   "icon": "🧪",
    "n": "대학원생",
-   "d": "논문 마감 주간. 연구실과 도서관 사이를 오간다.",
-   "color": "#5b3f8c",
-   "xp": 160,
+   "d": "논문 마감 주간. 연구동과 학술정보관 사이를 오간다.",
+   "color": "#2a7b3a",
+   "xp": 150,
    "en": {
     "n": "Grad Student",
-    "d": "Thesis deadline week. Back and forth between lab and library."
+    "d": "Thesis deadline week. Back and forth between the research buildings and the library."
    },
    "steps": [
     {
      "spot": "gate",
-     "t": "정문에서 출근하기",
+     "t": "정문으로 출근하기",
      "say": "밤새 돌린 실험이 끝났다는 알림이 왔다. 발걸음이 빨라진다.",
      "en": {
       "t": "Commute in through the main gate",
@@ -134,21 +149,80 @@
      }
     },
     {
-     "b": "본관",
-     "t": "본관에서 연구비 서류 내기(E)",
+     "b": "연구행정동",
+     "t": "연구행정동에 연구비 서류 내기(E)",
      "say": "서류 한 장에 도장 세 개. 담당 선생님이 빠진 칸을 짚어 준다.",
      "en": {
-      "t": "Hand in grant paperwork at the main building (E)",
+      "t": "Hand in grant paperwork at the Research Administration Bldg (E)",
       "say": "Three stamps on one form. The officer points out the blank you missed."
      }
     },
     {
-     "spot": "park",
-     "t": "잔디 광장에서 머리 식히기",
-     "say": "바람을 쐬니 막혔던 문제의 실마리가 하나 떠오른다.",
+     "b": "학술정보관",
+     "t": "학술정보관에서 논문 찾기(E)",
+     "say": "1층부터 6층까지 뚫린 가운데 공간. 올려다보다가 목이 뻐근해진다.",
      "en": {
-      "t": "Clear your head on the lawn",
-      "say": "Some fresh air, and a lead on the stuck problem comes to you."
+      "t": "Look up papers at the library (E)",
+      "say": "An atrium open from the 1st to the 6th floor. You stare up until your neck is stiff."
+     }
+    },
+    {
+     "spot": "lake",
+     "t": "상동지에서 머리 식히기",
+     "say": "물을 보고 있으니 막혔던 그래프의 이유가 하나 떠오른다.",
+     "en": {
+      "t": "Clear your head at Sangdongji",
+      "say": "Watching the water, one reason for the broken graph comes to you."
+     }
+    }
+   ]
+  },
+  {
+   "id": "robot",
+   "icon": "🤖",
+   "n": "로봇 동아리원",
+   "d": "축제 시연 날. 직접 만든 자율주행 로봇을 캠퍼스 한 바퀴 돌려야 한다.",
+   "color": "#e66100",
+   "xp": 160,
+   "en": {
+    "n": "Robot Club Member",
+    "d": "Demo day. Your homemade self-driving robot has to finish one lap of campus."
+   },
+   "steps": [
+    {
+     "b": "로봇시스템IT융합연구동",
+     "t": "로봇시스템IT융합연구동에서 로봇 챙기기(E)",
+     "say": "배터리 완충, 바퀴 나사 확인. 이름표에는 '한 바퀴만 부탁해'라고 적었다.",
+     "en": {
+      "t": "Pick up the robot at the Robotics and IT Convergence Research Bldg (E)",
+      "say": "Battery full, wheel screws checked. The name tag says 'Just one lap, please'."
+     }
+    },
+    {
+     "spot": "pond",
+     "t": "시간의 공원에서 장애물 시험",
+     "say": "벤치를 피해 가는 데 성공. 비둘기는 계산에 없었다.",
+     "en": {
+      "t": "Obstacle test at the Park of Time",
+      "say": "It dodges the bench. The pigeon was not in the model."
+     }
+    },
+    {
+     "spot": "gate",
+     "t": "정문 회전 길목 통과",
+     "say": "회전교차로에서 셔틀에게 길을 양보했다. 관객석에서 박수가 나온다.",
+     "en": {
+      "t": "Get through the main gate roundabout",
+      "say": "It yields to the shuttle at the roundabout. Applause from the crowd."
+     }
+    },
+    {
+     "spot": "field",
+     "t": "축구장 결승선 들어오기",
+     "say": "한 바퀴 완주. 로그를 보니 사람보다 신호를 더 잘 지켰다.",
+     "en": {
+      "t": "Cross the finish line at the soccer field",
+      "say": "One full lap. According to the log it obeyed signals better than people do."
      }
     }
    ]
@@ -158,7 +232,7 @@
    "icon": "🗂️",
    "n": "교직원",
    "d": "행사 날. 보이지 않는 곳에서 학교가 굴러가게 만든다.",
-   "color": "#2f6f4f",
+   "color": "#6d4aa8",
    "xp": 150,
    "en": {
     "n": "University Staff",
@@ -166,11 +240,11 @@
    },
    "steps": [
     {
-     "b": "본관",
-     "t": "본관에서 행사 준비 회의(E)",
+     "b": "연구행정동",
+     "t": "연구행정동에서 행사 준비 회의(E)",
      "say": "좌석 배치, 안내판, 비 올 때 동선까지. 회의록이 세 장째다.",
      "en": {
-      "t": "Event prep meeting at the main building (E)",
+      "t": "Event prep meeting at the Research Administration Bldg (E)",
       "say": "Seating, signs, even a rain plan. The minutes are on page three."
      }
     },
@@ -184,11 +258,11 @@
      }
     },
     {
-     "spot": "field",
-     "t": "대운동장 무대 점검",
+     "b": "스포츠센터",
+     "t": "스포츠센터 행사장 점검(E)",
      "say": "마이크 테스트, 하나 둘. 행사는 별일 없이 끝났다. 별일 없게 만드는 게 가장 큰 일이었다.",
      "en": {
-      "t": "Check the stage at the main field",
+      "t": "Check the venue at the Sports Complex (E)",
       "say": "Mic check, one, two. The event ended without a hitch. Making it hitch-free was the real job."
      }
     }
@@ -198,39 +272,39 @@
    "id": "walker",
    "icon": "👟",
    "n": "저녁 산책객",
-   "d": "동네 주민. 저녁마다 캠퍼스를 한 바퀴 돈다.",
-   "color": "#c0562b",
-   "xp": 140,
+   "d": "테크노폴리스 주민. 저녁마다 캠퍼스를 한 바퀴 돈다.",
+   "color": "#8a6d00",
+   "xp": 120,
    "en": {
     "n": "Evening Walker",
-    "d": "A neighbor who loops the campus every evening."
+    "d": "A Technopolis neighbor who loops the campus every evening."
    },
    "steps": [
     {
-     "spot": "gate",
-     "t": "정문으로 들어서기",
+     "spot": "park",
+     "t": "후문 큰 나무 쉼터로 들어서기",
      "say": "퇴근길에 운동화를 갈아 신고 캠퍼스로 들어선다.",
      "en": {
-      "t": "Enter through the main gate",
+      "t": "Enter by the big tree at the back gate",
       "say": "On the way home from work you switch to sneakers and walk in."
      }
     },
     {
      "spot": "pond",
-     "t": "캠퍼스 연못 한 바퀴",
-     "say": "물가에 비친 가로등 불빛이 흔들린다.",
+     "t": "시간의 공원 한 바퀴",
+     "say": "물길에 비친 연구동 불빛이 흔들린다.",
      "en": {
-      "t": "One lap of the campus pond",
-      "say": "Streetlights shimmer on the water."
+      "t": "One lap of the Park of Time",
+      "say": "Research building lights shimmer on the water."
      }
     },
     {
      "spot": "field",
-     "t": "대운동장에서 마무리 걷기",
-     "say": "트랙 위로 해가 진다. 오늘도 만 보를 넘겼다.",
+     "t": "축구장에서 마무리 걷기",
+     "say": "트랙 너머로 비슬산 쪽 해가 진다. 오늘도 만 보를 넘겼다.",
      "en": {
-      "t": "Finish with a walk at the main field",
-      "say": "The sun sets over the track. Another ten thousand steps."
+      "t": "Finish with a walk at the soccer field",
+      "say": "The sun sets toward Biseulsan. Another ten thousand steps."
      }
     }
    ]

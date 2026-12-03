@@ -1,50 +1,212 @@
 {
- "_note": "임시: 공용 뼈대(경북대 대구캠퍼스) 지도 설정. 실제 캠퍼스로 맞출 때 name, origin, bbox, campus_way 를 바꾸고 fetch_osm.py, build_campus.py 를 다시 돌린다.",
  "school": "대구경북과학기술원",
  "school_en": "Daegu Gyeongbuk Institute of Science and Technology",
- "name": "경북대학교 대구캠퍼스",
- "name_en": "Kyungpook National University, Daegu campus",
+ "name": "대구경북과학기술원 현풍캠퍼스",
+ "name_en": "DGIST, Hyeonpung campus",
  "origin": [
-  128.6104,
-  35.8905
+  128.4555,
+  35.705
  ],
  "bbox": [
-  128.5999,
-  35.8815,
-  128.6208,
-  35.8994
+  128.4455,
+  35.6985,
+  128.4655,
+  35.7125
  ],
  "tiles": [
   3,
   3
  ],
  "campus_relation": null,
- "campus_way": 224705986,
+ "campus_way": null,
  "kinds": [
   [
    "dorm",
-   "생활관|기숙사|학사|BTL|dormitory"
+   "생활관|기숙사|dormitory"
   ],
   [
    "food",
-   "식당|카페|cafeteria|restaurant|cafe|복지관"
+   "식당|카페|cafeteria|restaurant|cafe"
   ],
   [
    "library",
-   "도서관|library"
+   "학술정보관|도서관|library"
   ],
   [
    "club",
-   "학생회관|체육관|강당|문화관|스포츠|gym"
+   "체육관|강당|컨벤션|gym"
   ],
   [
    "admin",
-   "본부|본관|행정|admin"
+   "본부|행정|admin"
   ],
   [
    "lab",
-   "연구|실험|센터|온실|institute|lab"
+   "연구|실험|센터|R\\d|lab"
   ]
  ],
- "overrides": {}
+ "overrides": {
+  "대구경북과학기술원 강의동": {
+   "n": "컨실리언스홀과 학과동",
+   "en": "Consilience Hall and department wings",
+   "d": "E1~E7",
+   "k": "lecture"
+  },
+  "E8 학술정보관": {
+   "n": "학술정보관",
+   "en": "Library (Academic Information Center)",
+   "d": "E8"
+  },
+  "에너지연구동 R3": {
+   "n": "에너지연구동",
+   "en": "Energy Research Bldg",
+   "d": "R3"
+  },
+  "나노바이오연구동 R2": {
+   "n": "나노바이오연구동",
+   "en": "Nano-Bio Research Bldg",
+   "d": "R2"
+  },
+  "연구행정동": {
+   "en": "Research Administration Bldg"
+  },
+  "창업지원 센터": {
+   "n": "창업지원센터",
+   "en": "Startup Support Center"
+  },
+  "1570047430": {
+   "n": "로봇시스템IT융합연구동",
+   "en": "Robotics and IT Convergence Research Bldg",
+   "d": "R4",
+   "k": "lab"
+  },
+  "1301230245": {
+   "n": "학생 생활관",
+   "en": "Student Residence"
+  },
+  "1301230246": {
+   "n": "학생 생활관",
+   "en": "Student Residence"
+  },
+  "1301230247": {
+   "n": "학생 생활관",
+   "en": "Student Residence"
+  },
+  "1301230248": {
+   "n": "학생 생활관",
+   "en": "Student Residence"
+  },
+  "1301230249": {
+   "n": "학생 생활관",
+   "en": "Student Residence"
+  },
+  "1301230250": {
+   "n": "학생 생활관",
+   "en": "Student Residence"
+  },
+  "1301230251": {
+   "n": "학생 생활관",
+   "en": "Student Residence"
+  },
+  "1301230252": {
+   "n": "학생 생활관",
+   "en": "Student Residence"
+  },
+  "1301230253": {
+   "n": "학생 생활관",
+   "en": "Student Residence"
+  },
+  "1301230254": {
+   "n": "학생 생활관",
+   "en": "Student Residence"
+  },
+  "1301230255": {
+   "n": "학생 생활관",
+   "en": "Student Residence"
+  },
+  "종합체육관": {
+   "n": "스포츠센터",
+   "en": "DGIST Sports Complex",
+   "fl": 3,
+   "k": "club"
+  }
+ },
+ "campus_poly": [
+  [
+   128.45295,
+   35.708322
+  ],
+  [
+   128.4561,
+   35.707774
+  ],
+  [
+   128.4585,
+   35.707286
+  ],
+  [
+   128.45865,
+   35.705885
+  ],
+  [
+   128.45955,
+   35.705397
+  ],
+  [
+   128.4612,
+   35.704422
+  ],
+  [
+   128.4639,
+   35.703935
+  ],
+  [
+   128.4645,
+   35.703204
+  ],
+  [
+   128.4642,
+   35.702351
+  ],
+  [
+   128.4627,
+   35.701254
+  ],
+  [
+   128.4618,
+   35.69967
+  ],
+  [
+   128.4585,
+   35.69967
+  ],
+  [
+   128.4579,
+   35.700157
+  ],
+  [
+   128.4555,
+   35.700157
+  ],
+  [
+   128.45445,
+   35.701376
+  ],
+  [
+   128.454,
+   35.702838
+  ],
+  [
+   128.4534,
+   35.703204
+  ],
+  [
+   128.45205,
+   35.705276
+  ]
+ ],
+ "_campus_poly_note": "OSM 에 DGIST 캠퍼스 경계가 없어 순환도로, 기숙사, 운동장, 시간의 공원을 감싸는 다각형을 OSM 길 모양을 보고 손으로 그렸다(경위도).",
+ "area_buildings": [
+  "종합체육관"
+ ]
 }

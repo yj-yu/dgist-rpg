@@ -3,7 +3,7 @@
 관악 RPG(yj-yu/gwanak-rpg), KAIST RPG(yj-yu/kaist-rpg), 시립대 RPG(yj-yu/UOS-rpg)와 같은 방법으로 만드는 대구경북과학기술원 현풍캠퍼스 3D RPG. 지방거점국립대 9곳(kyungpook-rpg, pnu-rpg, chonnam-rpg, jbnu-rpg, chungnam-rpg, kangwon-rpg, gnu-rpg, cbnu-rpg, jejunu-rpg)이 같은 엔진을 쓴다. 먼저 `HANDOFF.md`를 읽는다.
 
 ## 지금 상태
-- 2026-12-03 공용 템플릿(경북대 RPG 엔진, 경북대 지도 임시)으로 시작했다. 실제 현풍캠퍼스 지도 맞추기는 따로 한다(HANDOFF.md).
+- 2026-12-03 실제 현풍캠퍼스 OSM 지도로 바꾸고 KAIST RPG의 GTA식 놀이(사람 모델, 차, 수배, 주먹, 셔틀 알바)를 시립대 RPG 이식본에서 옮겼다(HANDOFF.md).
 
 ## 커밋, 배포
 - 작업이 끝나면 문법 검사(아래)와 필요하면 `node tests/run.js tests/boot.js /tmp/out` 한 번만 하고 `main`에 바로 커밋, push한다. PR이나 확인 질문은 필요 없다.

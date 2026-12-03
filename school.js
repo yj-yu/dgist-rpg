@@ -1,5 +1,5 @@
-/* school.js: 이 저장소의 학교 설정. 엔진 파일은 지거국, 국립대 *-rpg 저장소가 같고 학교마다 다른 것은 이 파일, content/*.json, tools/site.json, campus.json 뿐이다.
-   지금 campus.json 과 start 는 공용 뼈대(경북대 지도)를 임시로 쓴다. 실제 캠퍼스 지도를 맞출 때 start, yaw, quests 를 함께 바꾼다. */
+/* school.js: 이 저장소의 학교 설정. 학교마다 다른 것은 이 파일, content/*.json, tools/site.json, campus.json, campus-traffic.js 뿐이다.
+   start, yaw 는 정문 나침반 조형물 안쪽에서 회전교차로 쪽을 본다. shuttle 은 campus-gta.js 가 읽는 교내 셔틀 노선(campus-traffic.js 고리 이름과 정류장). */
 window.SCHOOL = {
  "id": "dgist",
  "short": [
@@ -15,10 +15,10 @@ window.SCHOOL = {
   "Hyeonpung campus"
  ],
  "start": [
-  320,
-  581
+  236,
+  500
  ],
- "yaw": -2.567,
+ "yaw": 2.817,
  "titles": [
   [
    1,
@@ -37,23 +37,23 @@ window.SCHOOL = {
   ],
   [
    8,
-   "연못 벤치 단골",
-   "Pond Bench Regular"
+   "시간의 공원 벤치 단골",
+   "Park of Time Regular"
   ],
   [
    12,
-   "도서관 단골",
+   "학술정보관 단골",
    "Library Regular"
   ],
   [
    16,
-   "연구실 야행성",
-   "Lab Night Owl"
+   "연구동 야행성",
+   "Research Night Owl"
   ],
   [
    20,
-   "졸업 프로젝트 생존자",
-   "Capstone Survivor"
+   "로봇 시연 생존자",
+   "Robot Demo Survivor"
   ],
   [
    25,
@@ -68,40 +68,30 @@ window.SCHOOL = {
  ],
  "quests": [
   {
-   "id": "lib",
+   "id": "core",
    "t": [
-    "도서관 찾아가기",
-    "Visit the library"
+    "컨실리언스홀과 학술정보관 들르기",
+    "Visit Consilience Hall and the library"
    ],
-   "kind": "library",
-   "goal": 1,
-   "xp": 50
+   "rx": "컨실리언스홀|학술정보관",
+   "goal": 2,
+   "xp": 80
   },
   {
    "id": "lab",
    "t": [
-    "연구동 세 곳 둘러보기",
-    "Visit three research buildings"
+    "연구동 네 곳 둘러보기",
+    "Visit four research buildings"
    ],
-   "kind": "lab",
-   "goal": 3,
-   "xp": 100
-  },
-  {
-   "id": "food",
-   "t": [
-    "식당과 카페 두 곳 찾기",
-    "Find two places to eat"
-   ],
-   "kind": "food",
-   "goal": 2,
-   "xp": 60
+   "rx": "연구",
+   "goal": 4,
+   "xp": 120
   },
   {
    "id": "club",
    "t": [
-    "학생회관이나 체육관 들르기",
-    "Drop by the student center or gym"
+    "스포츠센터 들르기",
+    "Drop by the Sports Complex"
    ],
    "kind": "club",
    "goal": 1,
@@ -111,14 +101,77 @@ window.SCHOOL = {
    "id": "dorm",
    "t": [
     "생활관 세 곳 둘러보기",
-    "Tour three dorms"
+    "Tour three dorm buildings"
    ],
    "kind": "dorm",
    "goal": 3,
    "xp": 80
   }
  ],
- "testBuilding": "본관"
+ "testBuilding": "학술정보관",
+ "shuttle": {
+  "name": [
+   "DGIST 셔틀",
+   "DGIST campus shuttle"
+  ],
+  "loop": "east",
+  "stops": [
+   [
+    "gate",
+    "정문 회전교차로",
+    "Main Gate Roundabout",
+    null,
+    [
+     203,
+    198
+    ],
+    3.5
+   ],
+   [
+    "adm",
+    "연구행정동",
+    "Research Administration",
+    "연구행정동",
+    null,
+    3.5
+   ],
+   [
+    "robot",
+    "로봇연구동(R4)",
+    "Robotics Research (R4)",
+    "R4",
+    null,
+    3.5
+   ],
+   [
+    "energy",
+    "에너지연구동(R3)",
+    "Energy Research (R3)",
+    "R3",
+    null,
+    3.5
+   ],
+   [
+    "lib",
+    "학술정보관",
+    "Library",
+    "E8",
+    null,
+    3.5
+   ],
+   [
+    "back",
+    "후문 주차장",
+    "Back Gate Parking",
+    null,
+    [
+     -60,
+     140
+    ],
+    3.5
+   ]
+  ]
+ }
 };
 document.documentElement.style.setProperty("--c1", "#003a70");
 document.documentElement.style.setProperty("--c2", "#00a3a1");

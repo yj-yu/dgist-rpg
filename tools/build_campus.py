@@ -68,6 +68,8 @@ if CFG.get('campus_relation') and str(CFG['campus_relation']) in rels:
     cb = [[P(*c) for c in coords(r)] for r in rings(rels[str(CFG['campus_relation'])])]
 elif CFG.get('campus_way') and str(CFG['campus_way']) in ways:
     cb = [[P(*c) for c in coords(ways[str(CFG['campus_way'])][0])]]
+elif CFG.get('campus_poly'):  # OSM 에 캠퍼스 경계가 없을 때 site.json 에 손으로 그린 경위도 다각형
+    cb = [[P(*c) for c in CFG['campus_poly']]]
 def pip(x, z, poly):
     ins = False; j = len(poly) - 1
     for i in range(len(poly)):
@@ -122,6 +124,8 @@ def addb(ringids, tags, wid=None):
                'col': tags.get('building:colour'), 'rcol': tags.get('roof:colour'), 'osm': int(wid) if wid else None})
 for wid, (ids, tags) in ways.items():
     if 'building' in tags and tags['building'] != 'no' and ids[0] == ids[-1]: addb(ids, tags, wid)
+    # OSM 에 건물 윤곽 없이 시설 면만 있는 곳(site.json area_buildings 이름)은 그 면을 건물로 세운다
+    elif tags.get('name') in CFG.get('area_buildings', []) and ids[0] == ids[-1]: addb(ids, tags, wid)
 for rid, rel in rels.items():
     t = rel[1]
     if 'building' in t and t.get('type') == 'multipolygon':
@@ -130,7 +134,7 @@ for rid, rel in rels.items():
 # 학교별 손질(site.json overrides): 이름으로 층, 높이, 색, 영어 이름을 바로잡는다
 OV = CFG.get('overrides', {})
 for b in bs:
-    o = OV.get(b['n'])
+    o = OV.get(b['n']) or OV.get(str(b['osm']))  # 이름 또는 OSM way id
     if not o: continue
     if 'fl' in o and 'h' not in o: b['h'] = round(o['fl'] * 3.8 + 1.2, 1)
     b.update(o); b['hs'] = 'override'
