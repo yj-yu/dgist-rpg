@@ -392,5 +392,144 @@
     "d": "An azalea of the kind that paints Biseulsan pink every spring."
    }
   }
+ ],
+ "folks": [
+  {
+   "id": "compassguide",
+   "icon": "🧭",
+   "n": "나침반 조형물 앞 대학원생",
+   "role": "정문 나침반 앞에서 방문객을 맞는 대학원생",
+   "at": {
+    "c": [
+     193.2,
+     519.8
+    ]
+   },
+   "trail": "labfirst",
+   "find": "needle",
+   "lines": [
+    "정문 나침반 보셨어요? 연구 방향을 잘 잡으라는 뜻이래요.",
+    "우리 학교는 거꾸로 시작했어요. 2004년 국가 연구소가 먼저 섰고, 2008년에 법이 바뀌어서 대학이 됐죠.",
+    "학부생 첫 학기는 2014년이었어요. 학사 캠퍼스가 문을 연 그해요.",
+    "바늘 하나가 떨어져 있던데, 주워 보면 늘 연구실 쪽을 가리킬 거예요."
+   ],
+   "en": {
+    "n": "Grad student at the compass",
+    "role": "A grad student who greets visitors at the gate compass",
+    "lines": [
+     "Seen the big compass at the gate? It means find the right direction for your research.",
+     "We started backwards. A national research institute came first in 2004, and a 2008 law change made it a university.",
+     "The first undergraduate semester was in 2014, the year the undergraduate campus opened.",
+     "There's a needle lying around. Pick it up and it'll always point to the lab."
+    ]
+   }
+  },
+  {
+   "id": "cellist",
+   "icon": "🎻",
+   "n": "첼로 연습하는 공대생",
+   "role": "필수 음악 수업 때문에 첼로를 처음 잡은 2학년",
+   "at": {
+    "near": "^학생 생활관$"
+   },
+   "trail": "dalbit",
+   "find": "cellobow",
+   "lines": [
+    "오전엔 수식 풀고 오후엔 첼로 켜요. 우리 학교는 음악 수업이 필수거든요.",
+    "피아노, 첼로, 클라리넷 중에 고르거나 합창을 해요. 저는 첼로를 골랐는데 아직 소리가 좀 삐걱대요.",
+    "철학이랑 역사도 필수라서 시간표가 생각보다 다채로워요.",
+    "연습하다 활 하나를 어디 두고 왔어요. 송진 냄새 나는 거 보이면 제 거예요."
+   ],
+   "en": {
+    "n": "Engineering cellist",
+    "role": "A sophomore who picked up the cello for the required music course",
+    "lines": [
+     "Equations in the morning, cello in the afternoon. Music is a required course here.",
+     "You choose piano, cello or clarinet, or join the choir. I chose cello, and it still squeaks a bit.",
+     "Philosophy and history are required too, so the timetable is more colorful than you'd think.",
+     "I left a bow somewhere while practicing. If you see one that smells of rosin, it's mine."
+    ]
+   }
+  },
+  {
+   "id": "dalgu",
+   "icon": "🦦",
+   "n": "달구",
+   "role": "상동지 물가를 산책하는 수달 마스코트",
+   "at": {
+    "area": "^상동지$"
+   },
+   "trail": "biseul",
+   "find": "otterprint",
+   "lines": [
+    "어, 들켰다! 나 달구야. DGIST 마스코트 수달이지.",
+    "수달이 저수지 옆에 사는 거, 잘 어울리지? 물가가 내 산책로야.",
+    "비슬산 바람 맞으면서 낙동강 쪽까지 걸어 봐. 나도 가끔 몰래 따라가.",
+    "진흙에 찍힌 작은 발자국 봤어? 그거 내 거야. 비밀이다."
+   ],
+   "en": {
+    "n": "Dalgu",
+    "role": "The otter mascot strolling by Sangdongji reservoir",
+    "lines": [
+     "Oops, spotted! I'm Dalgu, the DGIST otter mascot.",
+     "An otter living by the reservoir, fits nicely, right? The shore is my walking path.",
+     "Walk toward the Nakdong River with the Biseulsan breeze. Sometimes I tag along quietly.",
+     "See those little prints in the mud? Mine. Keep it a secret."
+    ]
+   }
+  },
+  {
+   "id": "lostfresh",
+   "icon": "📚",
+   "n": "학술정보관에서 길 잃은 새내기",
+   "role": "뫼비우스 띠 같은 도서관에서 출구를 찾는 새내기",
+   "at": {
+    "near": "^학술정보관$"
+   },
+   "find": "mobius",
+   "lines": [
+    "저기요, 혹시 출구가 어느 쪽이에요? 한 바퀴 돌았는데 다시 여기예요.",
+    "건물이 뫼비우스의 띠를 닮았대요. 1층부터 6층까지 가운데가 뚫려 있어서 예쁘긴 한데요.",
+    "냉난방은 땅속 열로 한대요. 그래서 그런지 오래 있어도 쾌적해요. 길만 찾으면요.",
+    "띠 모양 책갈피를 하나 주웠다가 또 잃어버렸어요. 앞뒤가 구분 안 되는 그거요."
+   ],
+   "en": {
+    "n": "Freshman lost in the library",
+    "role": "A freshman searching for the exit in the Mobius-shaped library",
+    "lines": [
+     "Excuse me, which way is the exit? I did a full loop and ended up here again.",
+     "They say the building looks like a Mobius strip. The atrium is open from the 1st to the 6th floor. Pretty, at least.",
+     "Heating and cooling come from geothermal energy, so it's comfy to stay long. If you can find your way.",
+     "I found a strip-shaped bookmark and lost it again. The one with no front or back."
+    ]
+   }
+  },
+  {
+   "id": "dalbitfan",
+   "icon": "🌙",
+   "n": "달빛제 응원단장",
+   "role": "스포츠센터에서 축제 응원을 맡았던 4학년",
+   "at": {
+    "near": "^스포츠센터$"
+   },
+   "trail": "dalbit",
+   "find": "glowstick",
+   "lines": [
+    "2016년이랑 2017년 달빛제 땐 GIST 학생들이 와서 축구, 농구, 배드민턴으로 겨뤘대. 두 과기원 연합제전이었지.",
+    "나는 그때 이야기 듣고 응원단에 들어왔어. 목은 쉬어도 그날 기억은 안 쉬어.",
+    "축제 밤엔 축구장에서 가요제랑 축하 공연이 이어져. 꼭 가 봐.",
+    "응원봉 하나 여기 굴러다니던데, 아직 불 들어오면 네 거 해."
+   ],
+   "en": {
+    "n": "Dalbit Festival cheer captain",
+    "role": "A senior who led cheering at the sports center",
+    "lines": [
+     "At Dalbit Festival in 2016 and 2017, GIST students came over for soccer, basketball and badminton. A joint games of the two institutes.",
+     "Those stories got me into the cheer squad. My voice gives out, my memories don't.",
+     "On festival nights the soccer field hosts a singing contest and shows. Don't miss it.",
+     "There's a glow stick rolling around here. If it still lights up, it's yours."
+    ]
+   }
+  }
  ]
 }
