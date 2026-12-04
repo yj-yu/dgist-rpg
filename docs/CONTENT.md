@@ -27,3 +27,4 @@
 - 2019년 세계명문대학 조정축제(달성 낙동조정장, 7개교 5개국): 대학저널 https://dhnews.co.kr/news/view/179519743197514
 - 시간의 공원, Big tree zone, 상동지, 축구장 자리: OpenStreetMap 이름.
 - 동아리: DGIST 학생 언론 DNA 「한 눈에 보는 DGIST 학생 사회」 중앙동아리 목록 https://dgistdna.com/421
+- 응원단: 공개 자료(학교 홈페이지, 언론)에서 이름을 확인하지 못해 응원단(cheer)은 넣지 않았다(2026-12-04). 행사는 lore.json seasons에 있고 출처는 위 표.

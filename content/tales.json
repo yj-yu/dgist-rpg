@@ -242,6 +242,7 @@
    "icon": "🧭",
    "n": "나침반 바늘",
    "d": "정문 나침반 조형물에서 떨어진 듯한 바늘. 늘 연구실 쪽을 가리킨다.",
+   "h": "학교로 들어서는 문 옆 조형물",
    "at": {
     "c": [
      193.2,
@@ -251,7 +252,8 @@
    },
    "en": {
     "n": "Compass needle",
-    "d": "A needle that seems to have fallen off the gate compass. It always points toward the lab."
+    "d": "A needle that seems to have fallen off the gate compass. It always points toward the lab.",
+    "h": "By the sculpture at the entrance gate"
    }
   },
   {
@@ -259,12 +261,14 @@
    "icon": "♾️",
    "n": "뫼비우스 책갈피",
    "d": "학술정보관을 닮은 띠 모양 책갈피. 앞면과 뒷면이 구분되지 않는다.",
+   "h": "앞뒤가 이어진 띠를 닮은 건물",
    "at": {
     "near": "^학술정보관$"
    },
    "en": {
     "n": "Mobius bookmark",
-    "d": "A strip shaped bookmark modeled on the library. You can't tell the front from the back."
+    "d": "A strip shaped bookmark modeled on the library. You can't tell the front from the back.",
+    "h": "The building shaped like a never-ending loop"
    }
   },
   {
@@ -272,12 +276,14 @@
    "icon": "🧬",
    "n": "DNA 모형",
    "d": "컨실리언스홀 설계를 떠올리게 하는 꼬인 사다리 모형.",
+   "h": "꼬인 사다리처럼 설계한 긴 건물",
    "at": {
     "near": "^컨실리언스홀과 학과동$"
    },
    "en": {
     "n": "DNA model",
-    "d": "A twisted ladder model that recalls Consilience Hall's design."
+    "d": "A twisted ladder model that recalls Consilience Hall's design.",
+    "h": "The long building designed like a twisted ladder"
    }
   },
   {
@@ -285,12 +291,14 @@
    "icon": "🧩",
    "n": "MIREBraiN 퍼즐 조각",
    "d": "대학원 여섯 전공 머리글자를 모으면 MIREBraiN이 된다. 이 조각엔 R(로봇)이 적혀 있다.",
+   "h": "로봇을 연구하는 건물 근처",
    "at": {
     "near": "^로봇시스템IT융합연구동$"
    },
    "en": {
     "n": "MIREBraiN puzzle piece",
-    "d": "The initials of the six graduate majors spell MIREBraiN. This piece has the R, for robotics."
+    "d": "The initials of the six graduate majors spell MIREBraiN. This piece has the R, for robotics.",
+    "h": "Near the building where robots are studied"
    }
   },
   {
@@ -298,13 +306,15 @@
    "icon": "🦦",
    "n": "달구 발자국",
    "d": "상동지 물가에 찍힌 작은 발자국. 마스코트 달구가 다녀간 걸까.",
+   "h": "캠퍼스 안 저수지 물가",
    "at": {
     "spot": "lake",
     "area": "^상동지$"
    },
    "en": {
     "n": "Dalgu's footprint",
-    "d": "A small print at the reservoir's edge. Did the otter mascot Dalgu stop by?"
+    "d": "A small print at the reservoir's edge. Did the otter mascot Dalgu stop by?",
+    "h": "On the bank of the campus reservoir"
    }
   },
   {
@@ -312,12 +322,14 @@
    "icon": "🎻",
    "n": "첼로 활",
    "d": "필수 음악 수업에서 쓰던 활. 송진 냄새가 난다.",
+   "h": "창밖으로 산이 보이는 생활관",
    "at": {
     "near": "^학생 생활관$"
    },
    "en": {
     "n": "Cello bow",
-    "d": "A bow from the required music class. It smells of rosin."
+    "d": "A bow from the required music class. It smells of rosin.",
+    "h": "The dorm with a mountain out the window"
    }
   },
   {
@@ -325,6 +337,7 @@
    "icon": "🚣",
    "n": "조정 노",
    "d": "낙동강 조정축제에서 쓰던 노 한 자루.",
+   "h": "학교 문 앞, 강 쪽으로 가는 길목",
    "at": {
     "spot": "gate",
     "c": [
@@ -334,7 +347,8 @@
    },
    "en": {
     "n": "Rowing oar",
-    "d": "An oar from the rowing festival on the Nakdong."
+    "d": "An oar from the rowing festival on the Nakdong.",
+    "h": "At the gate, on the way toward the river"
    }
   },
   {
@@ -342,13 +356,15 @@
    "icon": "🏃",
    "n": "D-RUNNER 번호표",
    "d": "캠퍼스를 달리는 마라톤 D-RUNNER 참가 번호표.",
+   "h": "달리기 대회가 지나가는 운동장",
    "at": {
     "area": "^디지스트 축구장$",
     "spot": "field"
    },
    "en": {
     "n": "D-RUNNER race bib",
-    "d": "A race bib from D-RUNNER, the marathon that loops campus."
+    "d": "A race bib from D-RUNNER, the marathon that loops campus.",
+    "h": "The field the campus race runs past"
    }
   },
   {
@@ -356,12 +372,14 @@
    "icon": "🌕",
    "n": "달빛제 응원봉",
    "d": "GIST 학생들과 겨루던 달빛제 날의 응원봉.",
+   "h": "스쿼시장이 있는 운동 건물",
    "at": {
     "near": "^스포츠센터$"
    },
    "en": {
     "n": "Dalbitje glow stick",
-    "d": "A glow stick from the Dalbitje festival, when GIST students came to compete."
+    "d": "A glow stick from the Dalbitje festival, when GIST students came to compete.",
+    "h": "The sports building with a squash court"
    }
   },
   {
@@ -369,13 +387,15 @@
    "icon": "📖",
    "n": "비슬사계 북라운지 책",
    "d": "시간의 정원 야외 북라운지에서 누군가 읽다 둔 책.",
+   "h": "시간을 이름에 담은 정원",
    "at": {
     "spot": "pond",
     "area": "^디지스트 시간의 공원$"
    },
    "en": {
     "n": "Book from the lounge",
-    "d": "A book someone left open at the outdoor book lounge in the Garden of Time."
+    "d": "A book someone left open at the outdoor book lounge in the Garden of Time.",
+    "h": "The garden with time in its name"
    }
   },
   {
@@ -383,13 +403,15 @@
    "icon": "🌸",
    "n": "비슬산 참꽃",
    "d": "봄이면 비슬산을 붉게 물들이는 참꽃 한 송이.",
+   "h": "커다란 나무 한 그루가 선 쉼터",
    "at": {
     "spot": "park",
     "area": "^Big tree zone$"
    },
    "en": {
     "n": "Biseulsan azalea",
-    "d": "An azalea of the kind that paints Biseulsan pink every spring."
+    "d": "An azalea of the kind that paints Biseulsan pink every spring.",
+    "h": "The rest spot under the big tree"
    }
   }
  ],
@@ -413,6 +435,10 @@
     "학부생 첫 학기는 2014년이었어요. 학사 캠퍼스가 문을 연 그해요.",
     "바늘 하나가 떨어져 있던데, 주워 보면 늘 연구실 쪽을 가리킬 거예요."
    ],
+   "after": [
+    "학술정보관까지 왔으면 연구소에서 대학까지 순서대로 다 본 거예요.",
+    "길을 잃으면 가운데 뚫린 데를 올려다보세요. 그게 이 건물의 나침반이에요."
+   ],
    "en": {
     "n": "Grad student at the compass",
     "role": "A grad student who greets visitors at the gate compass",
@@ -421,6 +447,10 @@
      "We started backwards. A national research institute came first in 2004, and a 2008 law change made it a university.",
      "The first undergraduate semester was in 2014, the year the undergraduate campus opened.",
      "There's a needle lying around. Pick it up and it'll always point to the lab."
+    ],
+    "after": [
+     "Reaching the Library means you've seen it all in order, from research institute to university.",
+     "If you get lost, look up through the open atrium. That's this building's compass."
     ]
    }
   },
@@ -440,6 +470,9 @@
     "철학이랑 역사도 필수라서 시간표가 생각보다 다채로워요.",
     "연습하다 활 하나를 어디 두고 왔어요. 송진 냄새 나는 거 보이면 제 거예요."
    ],
+   "after": [
+    "축구장까지 다 돌았어요? 축제 밤엔 거기서 가요제가 열려요. 저도 언젠가 첼로 들고 서 보려고요."
+   ],
    "en": {
     "n": "Engineering cellist",
     "role": "A sophomore who picked up the cello for the required music course",
@@ -448,6 +481,9 @@
      "You choose piano, cello or clarinet, or join the choir. I chose cello, and it still squeaks a bit.",
      "Philosophy and history are required too, so the timetable is more colorful than you'd think.",
      "I left a bow somewhere while practicing. If you see one that smells of rosin, it's mine."
+    ],
+    "after": [
+     "You made it around to the soccer field? On festival nights the song contest happens there. Someday I'll stand up there with my cello."
     ]
    }
   },
@@ -467,6 +503,10 @@
     "비슬산 바람 맞으면서 낙동강 쪽까지 걸어 봐. 나도 가끔 몰래 따라가.",
     "진흙에 찍힌 작은 발자국 봤어? 그거 내 거야. 비밀이다."
    ],
+   "after": [
+    "낙동강 가는 길까지 왔어? 나도 거기까진 몰래 따라가 봤어.",
+    "봄에 와 봐. 비슬산이 참꽃으로 붉게 물들어."
+   ],
    "en": {
     "n": "Dalgu",
     "role": "The otter mascot strolling by Sangdongji reservoir",
@@ -475,6 +515,10 @@
      "An otter living by the reservoir, fits nicely, right? The shore is my walking path.",
      "Walk toward the Nakdong River with the Biseulsan breeze. Sometimes I tag along quietly.",
      "See those little prints in the mud? Mine. Keep it a secret."
+    ],
+    "after": [
+     "You came all the way to the road toward the Nakdonggang? I've snuck that far myself.",
+     "Come in spring. Biseulsan turns red with azaleas."
     ]
    }
   },
@@ -520,6 +564,9 @@
     "축제 밤엔 축구장에서 가요제랑 축하 공연이 이어져. 꼭 가 봐.",
     "응원봉 하나 여기 굴러다니던데, 아직 불 들어오면 네 거 해."
    ],
+   "after": [
+    "한 바퀴 돌고 왔네! 응원은 목으로 하는 게 아니라 마음으로 하는 거야. 물론 목도 좀 쓰지만."
+   ],
    "en": {
     "n": "Dalbit Festival cheer captain",
     "role": "A senior who led cheering at the sports center",
@@ -528,6 +575,9 @@
      "Those stories got me into the cheer squad. My voice gives out, my memories don't.",
      "On festival nights the soccer field hosts a singing contest and shows. Don't miss it.",
      "There's a glow stick rolling around here. If it still lights up, it's yours."
+    ],
+    "after": [
+     "Back from the loop! Cheering comes from the heart, not the throat. Though the throat helps."
     ]
    }
   }

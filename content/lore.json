@@ -35,5 +35,22 @@
   {"id": "fall", "months": [9], "icon": "🔬", "t": "2학기 개강, 연구실 문 두드리기", "en": "Fall term, time to knock on lab doors", "hint": "연구동 하나 골라 구경 가기", "hintEn": "Pick a research building and take a look", "kind": "lab", "xp": 50, "say": "이번 학기엔 연구실 인턴을 해 보려고 메일을 세 번 고쳐 썼어요.", "sayEn": "I rewrote my email three times asking to intern in a lab this term."},
   {"id": "leaves", "months": [11], "icon": "🍁", "t": "비슬산 단풍", "en": "Autumn leaves on Biseulsan", "hint": "학생 생활관 창밖으로 단풍 보기", "hintEn": "See the autumn colors from the dorm window", "rx": "^학생 생활관$", "xp": 40, "say": "창밖 비슬산이 빨갛게 물들면 과제 마감도 같이 다가와요.", "sayEn": "When Biseulsan turns red outside the window, assignment deadlines close in too."},
   {"id": "winter", "months": [12, 1, 2], "icon": "❄️", "t": "겨울방학과 졸업 준비", "en": "Winter break and graduation prep", "hint": "창업지원센터에서 방학 계획 세우기", "hintEn": "Plan your break at the Startup Support Center", "rx": "창업지원센터", "xp": 50, "say": "졸업 앞둔 선배가 방학 동안 아이디어 하나를 회사로 키워 보겠대요.", "sayEn": "A senior about to graduate says they'll try to grow an idea into a company over the break."}
- ]
+ ],
+ "fortune": {
+  "lines": [
+   {"t": "비가 와도 컨실리언스홀 덕분에 한 방울도 안 맞는다.", "en": "Even in the rain, Consilience Hall keeps you bone dry."},
+   {"t": "학술정보관에서 출구를 한 번에 찾는다.", "en": "You find the Library exit on the first try."},
+   {"t": "비슬산이 또렷하게 보이는 날. 날씨도 기분도 맑음.", "en": "Biseulsan looks sharp today. Clear skies, clear mood."},
+   {"t": "오늘은 첼로 활이 삐걱대지 않는다.", "en": "Your cello bow doesn't squeak today."},
+   {"t": "2층 식당 줄이 짧고 편의점도 한산하다.", "en": "Short line at the second-floor cafeteria, and the convenience store's quiet too."},
+   {"t": "대구 더위가 오늘은 한 걸음 물러난다.", "en": "The Daegu heat backs off a step today."}
+  ],
+  "items": [
+   {"i": "🦦", "n": "수달 인형", "en": {"n": "Otter plush"}},
+   {"i": "🎻", "n": "송진 한 조각", "en": {"n": "A cake of rosin"}},
+   {"i": "👟", "n": "러닝화 끈", "en": {"n": "Running shoelaces"}},
+   {"i": "🧭", "n": "미니 나침반 배지", "en": {"n": "Mini compass pin"}},
+   {"i": "🌺", "n": "참꽃 압화 책갈피", "en": {"n": "Pressed azalea bookmark"}}
+  ]
+ }
 }
