@@ -18,3 +18,11 @@
 | 학교 색 파랑, 회색 | 영어 위키백과 「Daegu Gyeongbuk Institute of Science and Technology」 https://en.wikipedia.org/wiki/Daegu_Gyeongbuk_Institute_of_Science_and_Technology |
 | DGIF 2012년 시작, 1, 2회 엑스코, 2014년 3회 학사 캠퍼스 | 한국어 위키백과 「대구경북과학기술원」 https://ko.wikipedia.org/wiki/대구경북과학기술원 |
 | 2026년 DGDG 페스티벌(5월 15일, 학생회), 게임 속 이달의 행사 | https://dgistdna.com/1108 |
+
+## 이야기 길(tales.json)
+- 이야기 길과 명물 찾기(campus-tales.js)는 위 facts.json 출처(2004년 연구소 출발, 2008년 법 개정, 2014년 학사 캠퍼스, 컨실리언스홀 DNA 설계, 학술정보관 뫼비우스와 지열, MIREBraiN, D-RUNNER, 2026년 DGDG 페스티벌)를 다시 엮었다. 문장은 새로 썼다.
+- 필수 음악 수업(피아노, 첼로, 클라리넷, 합창), 철학과 역사 필수, 비슬빌리지 시설, 2011년부터 이어 온 비슬문화행사: 대학저널 https://dhnews.co.kr/news/view/179516647451861
+- 2026년 4월 비슬사계(시간의 정원, 야외 북라운지, 약 500명): 데일리안 https://www.dailian.co.kr/news/view/1637433
+- 달빛제와 GIST 연합제전(2016년 3회, 2017년 4회, 축구 농구 배드민턴): 대학저널 https://dhnews.co.kr/news/view/179515352118160 , https://dhnews.co.kr/news/view/179516380503439
+- 2019년 세계명문대학 조정축제(달성 낙동조정장, 7개교 5개국): 대학저널 https://dhnews.co.kr/news/view/179519743197514
+- 시간의 공원, Big tree zone, 상동지, 축구장 자리: OpenStreetMap 이름.
