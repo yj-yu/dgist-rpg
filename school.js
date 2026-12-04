@@ -239,5 +239,5 @@ window.SCHOOL.landmarks = [
 ];
 // 지역 메뉴(학식 버프 메뉴에 더해짐): [한국어, English, 아이콘, 속도 배수, 초]
 window.SCHOOL.menu = [["납작만두", "Flat dumplings (Daegu style)", "🥟", 1.15, 120], ["찜갈비", "Spicy braised short ribs", "🍖", 1.15, 150]];
-// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 대학저널 캠퍼스 기사에 학술정보관을 통유리가 감싼다고 나오고, 2010년대 한꺼번에 지은 캠퍼스라 밝은 판재와 유리 위주로 둠
-window.SCHOOL.facades = { mix: { stone: .5, glass: .4, ribbon: .1 }, names: [["학술정보관", "glass"], ["연구행정동|산학협력관", "stone"], ["비슬빌리지|생활관", "dorm"]], tint: { stone: "#eeece8" } };
+// school-facades: 건물 외벽 종류(campus-facades.js가 읽는다). 근거: 대학저널 캠퍼스 기사에 학술정보관을 통유리가 감싼다고 나오고, 2010년대 한꺼번에 지은 캠퍼스라 밝은 판재와 유리 위주로 둠 로드뷰(2026-12-04): 대학본부는 연회색 석재판 고층에 세로 창이 흩어져 있고 아래는 통유리 기단과 연두 유리 캐노피.
+window.SCHOOL.facades = { mix: {stone:.45, glass:.35, ribbon:.15, brick:.05}, names: [["학술정보관", "glass"], ["연구행정동|산학협력관", "stone"], ["비슬빌리지|생활관", "dorm"]], tint: {stone:"#e8e8e6"} };
