@@ -26,3 +26,4 @@
 - 달빛제와 GIST 연합제전(2016년 3회, 2017년 4회, 축구 농구 배드민턴): 대학저널 https://dhnews.co.kr/news/view/179515352118160 , https://dhnews.co.kr/news/view/179516380503439
 - 2019년 세계명문대학 조정축제(달성 낙동조정장, 7개교 5개국): 대학저널 https://dhnews.co.kr/news/view/179519743197514
 - 시간의 공원, Big tree zone, 상동지, 축구장 자리: OpenStreetMap 이름.
+- 동아리: DGIST 학생 언론 DNA 「한 눈에 보는 DGIST 학생 사회」 중앙동아리 목록 https://dgistdna.com/421

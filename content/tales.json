@@ -531,5 +531,13 @@
     ]
    }
   }
+ ],
+ "clubs": [
+  {"n": "기타 동아리 시나브로", "d": "중앙동아리 기타 동아리. 코드 하나씩 익히다 보면 어느새 한 곡을 함께 친다.", "en": {"n": "Sinabro guitar club", "d": "A central guitar club. Learn one chord at a time and soon the whole room is playing a song together."}},
+  {"n": "농구 동아리 DGIST Whales", "d": "중앙동아리 농구팀. 실험이 끝난 저녁 체육관에 공 튀는 소리가 울린다.", "en": {"n": "DGIST Whales basketball club", "d": "The central basketball club. After lab hours the gym echoes with bouncing balls."}},
+  {"n": "사진 동아리 35MM", "d": "필름 한 통 길이만큼 캠퍼스를 걷는다. 현풍 들판 노을은 단골 사진이다.", "en": {"n": "35MM photography club", "d": "They walk the campus for one roll of film. Sunsets over the Hyeonpung fields are a regular shot."}},
+  {"n": "보드게임 동아리 GS24", "d": "보드게임 상자가 벽 한쪽을 채운다. 시험 끝난 날 밤이 가장 붐빈다.", "en": {"n": "GS24 board game club", "d": "Game boxes fill one wall. The busiest night is right after exams."}},
+  {"n": "천문 동아리 별빛달빛", "d": "도시 불빛이 덜한 캠퍼스에서 별과 달을 본다. 관측 날엔 망원경 앞에 줄이 선다.", "en": {"n": "Byeolbit Dalbit astronomy club", "d": "They watch stars and the moon from a campus with little city glare. On viewing nights a line forms at the telescope."}},
+  {"n": "커피 동아리 가베향", "d": "원두를 갈고 내리는 법을 같이 배운다. 천막 안에 갓 내린 커피 향이 가득하다.", "en": {"n": "Gabehyang coffee club", "d": "Members learn to grind and brew together. The tent smells of fresh coffee."}}
  ]
 }
