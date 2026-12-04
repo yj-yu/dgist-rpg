@@ -14,7 +14,11 @@
   {"t": "대구 시내 나가는 날은 버스 시간 맞추는 게 첫 번째 미션이에요.", "en": "Going into central Daegu, the first mission is catching the right bus."},
   {"t": "파랑과 회색이 학교 색이라 굿즈가 다 차분해 보여요.", "en": "The school colors are blue and gray, so all the merch looks calm."},
   {"t": "가을이 되면 비슬산 단풍이 창밖으로 보여서 공부하다 자꾸 멈춰요.", "en": "In autumn the Biseulsan foliage shows through the window and I keep stopping to look."},
-  {"t": "연구소로 먼저 시작한 학교라 그런지 실험실 분위기가 진해요.", "en": "Maybe because it started as a research institute, the lab culture runs deep."}
+  {"t": "연구소로 먼저 시작한 학교라 그런지 실험실 분위기가 진해요.", "en": "Maybe because it started as a research institute, the lab culture runs deep."},
+  {"t": "현풍은 곰탕이랑 할매국밥 골목이 유명해요. 시험 끝나면 국밥 먹으러 가요.", "en": "Hyeonpung is known for its gomtang and gukbap alley. After exams we go for a bowl."},
+  {"t": "봄이면 비슬산 참꽃 보러 가자는 말이 꼭 나와요. 산꼭대기가 분홍색이 된대요.", "en": "Every spring someone says let's go see the azaleas on Biseulsan. The summit turns pink, they say."},
+  {"t": "대구 시내까지 버스로 한참 걸려서, 시내 나가는 날은 할 일을 몰아서 해요.", "en": "The bus to downtown Daegu takes a while, so I pack every errand into one trip."},
+  {"t": "학생 수가 적어서 학교 행사에 가면 거의 다 아는 얼굴이에요. 숨을 데가 없어요.", "en": "There aren't many students, so at any school event I know nearly every face. Nowhere to hide."}
  ],
  "near": [
   {"rx": "컨실리언스홀", "t": "컨실리언스홀 끝에서 끝까지 걸으면 그게 오늘 운동이에요.", "en": "Walking Consilience Hall from one end to the other counts as today's workout."},
@@ -22,7 +26,18 @@
   {"rx": "학술정보관", "t": "학술정보관 가운데 뚫린 데를 올려다보면 뫼비우스 띠 안에 있는 기분이에요.", "en": "Look up through the library atrium and it feels like being inside a Möbius strip."},
   {"rx": "스포츠센터", "t": "스포츠센터에 스쿼시장이 있어서 스트레스 풀기 딱 좋아요.", "en": "The Sports Complex has squash courts. Perfect for working off stress."},
   {"rx": "비슬빌리지|학생 생활관", "t": "생활관 창문으로 비슬산이 보여요. 아침마다 날씨를 산으로 확인해요.", "en": "I can see Biseulsan from my dorm window. I check the weather by the mountain each morning."},
-  {"rx": "창업지원센터|산학협력관", "t": "창업 준비하는 선배들 보면 저도 아이디어 노트를 다시 펴게 돼요.", "en": "Seeing seniors work on startups makes me open my idea notebook again."}
+  {"rx": "창업지원센터|산학협력관", "t": "창업 준비하는 선배들 보면 저도 아이디어 노트를 다시 펴게 돼요.", "en": "Seeing seniors work on startups makes me open my idea notebook again."},
+  {"rx": "나노바이오연구동", "t": "나노바이오연구동 복도는 조용한데, 문 너머 장비 소리가 낮게 웅웅거려요.", "en": "The Nano-Bio research building hallway is quiet, but equipment hums low behind the doors."},
+  {"rx": "로봇시스템IT융합연구동", "t": "로봇 연구동 앞에서 가끔 바퀴 달린 로봇이 시험 주행을 해요. 길 비켜 주는 건 제 쪽이에요.", "en": "Sometimes a wheeled robot does test runs outside the robotics building. I'm the one who steps aside."},
+  {"rx": "에너지연구동", "t": "에너지연구동 사람들은 배터리 얘기만 나오면 눈이 반짝여요. 제 폰 배터리 고민도 들어 줬어요.", "en": "People in the energy building light up at any mention of batteries. They even listened to my phone battery woes."},
+  {"rx": "연구행정동", "t": "연구행정동 덕분에 실험실은 실험만 할 수 있대요. 서류 뒤에서 일하는 분들이 많아요.", "en": "Thanks to the research admin building, the labs get to focus on experiments. Lots of people work behind the paperwork."},
+  {"rx": "종합체육관", "t": "종합체육관 농구 코트는 밤 아홉 시가 제일 붐벼요. 실험 끝난 사람들이 다 모여요.", "en": "The gym's basketball court is busiest at 9 p.m. Everyone shows up once their experiments are done."},
+  {"rx": "디지스트 시간의 공원", "t": "시간의 공원 벤치에 앉으면 시간이 천천히 가요. 마감은 빨리 오고요.", "en": "Sit on a bench in the Park of Time and time slows down. Deadlines still arrive fast."},
+  {"rx": "만유인력 공원", "t": "만유인력 공원이라니, 이름 붙인 사람 센스 있어요. 여기선 사과도 조심히 먹어요.", "en": "A Gravity Park, what a name. I eat my apples carefully here."},
+  {"rx": "아폴로공원", "t": "아폴로공원 산책로를 한 바퀴 돌면 머리가 좀 식어요.", "en": "One lap of the Apollo Park trail and my head cools down a bit."},
+  {"rx": "부동지|상동지", "t": "연못가에 앉아 있으면 비슬산이 물에 비쳐요. 사진 찍기 제일 좋은 자리예요.", "en": "Sit by the pond and Biseulsan reflects in the water. Best photo spot around."},
+  {"rx": "디지스트 축구장", "t": "축구장 조명이 켜지면 대학원생 팀이랑 학부생 팀이 친선전을 해요. 점수는 아무도 안 세요.", "en": "When the field lights come on, a grad team and an undergrad team play a friendly. Nobody keeps score."},
+  {"rx": "Big tree zone", "t": "큰 나무 아래가 캠퍼스에서 몇 안 되는 진짜 그늘이에요. 여름엔 자리 경쟁이 있어요.", "en": "Under the big tree is one of the few real shade spots on campus. In summer there's competition for it."}
  ]
 ,
  "seasons": [
