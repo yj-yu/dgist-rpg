@@ -234,6 +234,84 @@
     "n": "Waterside Walk Below Biseulsan",
     "intro": "Campus leans against the slopes of Biseulsan, and the Nakdong River is just a short trip away. Wander slowly between the mountain and the water."
    }
+  },
+  {
+   "id": "hyeonpung",
+   "icon": "📜",
+   "n": "현풍이라는 이름",
+   "xp": 70,
+   "intro": "주소에 늘 붙는 '현풍'은 천 년도 넘은 이름이다. 신라 때부터 몇 번이나 이름을 갈아 끼운 동네를 캠퍼스 안에서 거꾸로 짚어 보자.",
+   "steps": [
+    {
+     "at": {
+      "near": "^영빈관$"
+     },
+     "n": "영빈관",
+     "t": "손님 맞는 집에서 동네 소개부터. 신라 때 이곳은 추량화현이라 불렸고, 757년 현효로 이름이 바뀌었다. 지금 이름 현풍은 940년 고려 초에 붙었다.",
+     "en": {
+      "n": "Guest House",
+      "t": "A welcome house is a good place to introduce the neighborhood. In Silla times this area was called Churyanghwa-hyeon, and in 757 it was renamed Hyeonhyo. The current name, Hyeonpung, dates to 940, early in Goryeo."
+     }
+    },
+    {
+     "at": {
+      "near": "^국제관 게스트하우스$"
+     },
+     "n": "국제관 게스트하우스",
+     "t": "1895년에는 현풍군이라는 어엿한 고을이었다. 1914년 행정구역을 정리하면서 현풍면이 되어 달성군에 들어갔다.",
+     "en": {
+      "n": "International Guest House",
+      "t": "In 1895 Hyeonpung was a county of its own. In the 1914 redistricting it became Hyeonpung-myeon and was folded into Dalseong County."
+     }
+    },
+    {
+     "at": {
+      "near": "^학생 생활관$"
+     },
+     "n": "학생 생활관",
+     "t": "2018년 11월 1일 현풍면이 현풍읍으로 올라섰다. 그날 이후 기숙사 우편물 주소도 한 글자 바뀌었다. 택배 기사님만 먼저 알아챘다는 말이 있다.",
+     "en": {
+      "n": "Student Residence",
+      "t": "On November 1, 2018, Hyeonpung-myeon was upgraded to Hyeonpung-eup, and the dorm mailing address changed by one syllable. Rumor says the delivery drivers noticed first."
+     }
+    },
+    {
+     "at": {
+      "spot": "gate",
+      "c": [
+       236,
+       500
+      ]
+     },
+     "n": "강창 가는 길",
+     "t": "조선 때 현의 서쪽에는 강창이라는 나루 창고가 있었다. 세금으로 걷은 쌀을 모아 낙동강 뱃길로 실어 날랐다. 지금은 같은 강에서 조정 배가 노를 젓는다.",
+     "en": {
+      "n": "Toward Gangchang",
+      "t": "In Joseon times a riverside storehouse called Gangchang stood west of town. Rice collected as tax was gathered there and shipped down the Nakdong River. Today rowing boats ply the same river."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "현풍이라는 이름은 언제 처음 붙었을까요?",
+    "o": [
+     "940년 고려 초",
+     "1914년",
+     "2018년"
+    ],
+    "a": 0,
+    "en": {
+     "q": "When was the name Hyeonpung first given?",
+     "o": [
+      "In 940, early Goryeo",
+      "In 1914",
+      "In 2018"
+     ]
+    }
+   },
+   "en": {
+    "n": "The Name Hyeonpung",
+    "intro": "The 'Hyeonpung' in every campus address is more than a thousand years old. Trace backward, from inside the campus, how this town changed its name again and again since Silla."
+   }
   }
  ],
  "finds": [
@@ -413,6 +491,21 @@
     "d": "An azalea of the kind that paints Biseulsan pink every spring.",
     "h": "The rest spot under the big tree"
    }
+  },
+  {
+   "id": "oldmap",
+   "icon": "🗺️",
+   "n": "옛 현풍 고을 지도",
+   "d": "현풍군 시절 고을이 그려진 지도 한 장. 서쪽 강가에 창고 하나가 작게 그려져 있다.",
+   "h": "손님을 맞는 집 앞",
+   "at": {
+    "near": "^영빈관$"
+   },
+   "en": {
+    "n": "Old Hyeonpung county map",
+    "d": "A map from the days when Hyeonpung was a county. A small storehouse is drawn on the riverbank to the west.",
+    "h": "In front of the house that welcomes guests"
+   }
   }
  ],
  "folks": [
@@ -580,14 +673,89 @@
      "Back from the loop! Cheering comes from the heart, not the throat. Though the throat helps."
     ]
    }
+  },
+  {
+   "id": "localhistory",
+   "icon": "📜",
+   "n": "동네 역사 동아리 학생",
+   "role": "주말마다 현풍 옛길을 걸으며 기록하는 학부생",
+   "at": {
+    "near": "^국제관 게스트하우스$"
+   },
+   "trail": "hyeonpung",
+   "find": "oldmap",
+   "lines": [
+    "여기 주소 현풍, 그냥 동네 이름 같죠? 940년부터 쓴 이름이에요.",
+    "신라 때는 추량화현, 그다음엔 현효였대요. 이름을 갈아 끼운 횟수로 치면 우리 학교보다 한참 선배예요.",
+    "2018년에 면에서 읍이 됐어요. 학생증 주소는 아직 옛날 걸로 적는 친구도 있어요.",
+    "영빈관 앞에 옛 지도가 떨어져 있던데, 강가 창고 그림을 찾아보세요."
+   ],
+   "after": [
+    "강창까지 다 봤네요. 쌀 싣던 강에서 이제는 조정을 하니, 동네도 연구소처럼 방향을 잘 트는 편이죠."
+   ],
+   "en": {
+    "n": "Local history club student",
+    "role": "An undergrad who walks Hyeonpung's old roads every weekend, taking notes",
+    "lines": [
+     "Hyeonpung in our address sounds like just a town name, right? It's been in use since 940.",
+     "In Silla times it was Churyanghwa, then Hyeonhyo. In name changes alone, it's way senior to our school.",
+     "In 2018 it went from myeon to eup. Some friends still write the old address on forms.",
+     "There's an old map lying in front of the Guest House. Look for the storehouse on the riverbank."
+    ],
+    "after": [
+     "You made it to Gangchang. The river that once carried rice now hosts rowing, so this town is good at changing course too, just like the institute."
+    ]
+   }
   }
  ],
  "clubs": [
-  {"n": "기타 동아리 시나브로", "d": "중앙동아리 기타 동아리. 코드 하나씩 익히다 보면 어느새 한 곡을 함께 친다.", "en": {"n": "Sinabro guitar club", "d": "A central guitar club. Learn one chord at a time and soon the whole room is playing a song together."}},
-  {"n": "농구 동아리 DGIST Whales", "d": "중앙동아리 농구팀. 실험이 끝난 저녁 체육관에 공 튀는 소리가 울린다.", "en": {"n": "DGIST Whales basketball club", "d": "The central basketball club. After lab hours the gym echoes with bouncing balls."}},
-  {"n": "사진 동아리 35MM", "d": "필름 한 통 길이만큼 캠퍼스를 걷는다. 현풍 들판 노을은 단골 사진이다.", "en": {"n": "35MM photography club", "d": "They walk the campus for one roll of film. Sunsets over the Hyeonpung fields are a regular shot."}},
-  {"n": "보드게임 동아리 GS24", "d": "보드게임 상자가 벽 한쪽을 채운다. 시험 끝난 날 밤이 가장 붐빈다.", "en": {"n": "GS24 board game club", "d": "Game boxes fill one wall. The busiest night is right after exams."}},
-  {"n": "천문 동아리 별빛달빛", "d": "도시 불빛이 덜한 캠퍼스에서 별과 달을 본다. 관측 날엔 망원경 앞에 줄이 선다.", "en": {"n": "Byeolbit Dalbit astronomy club", "d": "They watch stars and the moon from a campus with little city glare. On viewing nights a line forms at the telescope."}},
-  {"n": "커피 동아리 가베향", "d": "원두를 갈고 내리는 법을 같이 배운다. 천막 안에 갓 내린 커피 향이 가득하다.", "en": {"n": "Gabehyang coffee club", "d": "Members learn to grind and brew together. The tent smells of fresh coffee."}}
+  {
+   "n": "기타 동아리 시나브로",
+   "d": "중앙동아리 기타 동아리. 코드 하나씩 익히다 보면 어느새 한 곡을 함께 친다.",
+   "en": {
+    "n": "Sinabro guitar club",
+    "d": "A central guitar club. Learn one chord at a time and soon the whole room is playing a song together."
+   }
+  },
+  {
+   "n": "농구 동아리 DGIST Whales",
+   "d": "중앙동아리 농구팀. 실험이 끝난 저녁 체육관에 공 튀는 소리가 울린다.",
+   "en": {
+    "n": "DGIST Whales basketball club",
+    "d": "The central basketball club. After lab hours the gym echoes with bouncing balls."
+   }
+  },
+  {
+   "n": "사진 동아리 35MM",
+   "d": "필름 한 통 길이만큼 캠퍼스를 걷는다. 현풍 들판 노을은 단골 사진이다.",
+   "en": {
+    "n": "35MM photography club",
+    "d": "They walk the campus for one roll of film. Sunsets over the Hyeonpung fields are a regular shot."
+   }
+  },
+  {
+   "n": "보드게임 동아리 GS24",
+   "d": "보드게임 상자가 벽 한쪽을 채운다. 시험 끝난 날 밤이 가장 붐빈다.",
+   "en": {
+    "n": "GS24 board game club",
+    "d": "Game boxes fill one wall. The busiest night is right after exams."
+   }
+  },
+  {
+   "n": "천문 동아리 별빛달빛",
+   "d": "도시 불빛이 덜한 캠퍼스에서 별과 달을 본다. 관측 날엔 망원경 앞에 줄이 선다.",
+   "en": {
+    "n": "Byeolbit Dalbit astronomy club",
+    "d": "They watch stars and the moon from a campus with little city glare. On viewing nights a line forms at the telescope."
+   }
+  },
+  {
+   "n": "커피 동아리 가베향",
+   "d": "원두를 갈고 내리는 법을 같이 배운다. 천막 안에 갓 내린 커피 향이 가득하다.",
+   "en": {
+    "n": "Gabehyang coffee club",
+    "d": "Members learn to grind and brew together. The tent smells of fresh coffee."
+   }
+  }
  ]
 }
