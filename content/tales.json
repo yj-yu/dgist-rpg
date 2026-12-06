@@ -312,6 +312,69 @@
     "n": "The Name Hyeonpung",
     "intro": "The 'Hyeonpung' in every campus address is more than a thousand years old. Trace backward, from inside the campus, how this town changed its name again and again since Silla."
    }
+  },
+  {
+   "id": "sixinch",
+   "icon": "💾",
+   "n": "6인치 웨이퍼가 지나는 길",
+   "intro": "2021년 1월 DGIST 중앙기기센터는 0.5μm급 CMOS 표준 공정 라인을 6인치 클린룸에 열었다. 시설이 없는 학교와 연구소도 소자를 처음부터 끝까지 만들어 볼 수 있게 한 것이다. 그해 여름에는 반도체 연구소까지 생겼다.",
+   "xp": 60,
+   "steps": [
+    {
+     "at": {
+      "near": "^차세대반도체융합연구소$"
+     },
+     "n": "차세대반도체융합연구소",
+     "t": "2021년 6월 21일 문을 열었다. 소재, 소자공정, 설계 연구실에 나노팹공정센터와 분석평가센터를 묶었고, 학내 마흔여섯 명이 겸임으로 시작했다. 한 사람이 여러 명함을 들고 다니는 건 작은 과기원의 일상이다.",
+     "en": {
+      "n": "Institute of Next-generation Semiconductor Convergence Technology",
+      "t": "It opened on 21 June 2021, bundling materials, device process and design labs with a nanofab process center and an analysis center, and started with 46 campus members holding joint posts. Carrying several business cards at once is everyday life at a small institute."
+     }
+    },
+    {
+     "at": {
+      "near": "^창업지원센터$"
+     },
+     "n": "창업지원센터",
+     "t": "연구소가 내건 일 가운데 하나가 나노팹을 바탕으로 한 기술사업화와 새 산업 만들기다. 클린룸에서 나온 칩이 회사 이름을 달고 나가는 날을 이 근처에서 꿈꾼다.",
+     "en": {
+      "n": "Startup Support Center",
+      "t": "One of the institute's stated missions is turning nanofab work into businesses and new industries. Around here people dream of the day a chip from the cleanroom leaves with a company name on it."
+     }
+    },
+    {
+     "at": {
+      "near": "^컨실리언스홀과 학과동$"
+     },
+     "n": "컨실리언스홀",
+     "t": "또 하나는 반도체, 나노 인력 기르기다. 표준 공정 라인은 CMOS 교육 플랫폼으로도 쓰인다. 강의 시간에 외운 공정 순서를 방진복 입고 직접 밟아 보는 날이 진짜 시험이다.",
+     "en": {
+      "n": "Consilience Hall",
+      "t": "Another mission is training semiconductor and nano talent, and the standard process line doubles as a CMOS teaching platform. The real exam is the day you walk through the process steps you memorized, this time in a bunny suit."
+     }
+    }
+   ],
+   "quiz": {
+    "q": "2021년 DGIST에 열린 CMOS 표준 공정 라인의 클린룸은 몇 인치 웨이퍼 기준일까요?",
+    "o": [
+     "6인치",
+     "12인치",
+     "2인치"
+    ],
+    "a": 0,
+    "en": {
+     "q": "The CMOS standard process line DGIST opened in 2021 uses a cleanroom built for what wafer size?",
+     "o": [
+      "6 inch",
+      "12 inch",
+      "2 inch"
+     ]
+    }
+   },
+   "en": {
+    "n": "Where the Six-Inch Wafers Go",
+    "intro": "In January 2021 DGIST's Central Equipment Center opened a 0.5 μm CMOS standard process line in a six-inch cleanroom, so schools and institutes without such facilities could build devices from start to finish. That summer a semiconductor institute followed."
+   }
   }
  ],
  "finds": [
