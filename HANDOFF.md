@@ -59,3 +59,6 @@
 
 ## 캠퍼스 랜드마크
 - `campus-landmarks.js` + `SCHOOL.landmarks`: 정문, 시계탑, 석탑, 조형물 등 대표 랜드마크를 실제 OSM 자리에. 자세한 것은 `docs/LANDMARKS.md`.
+
+## 2026-12-09 RIG-004 — 승차 관절 회전 누적 수정
+- 기준 main `978bc4600f20fe7bf9a8bea5759708704a3bd0af`, 이전 QA 47769122749 및 Pages 47769122705 success. 금오공대 검증판 `fcd0d61b43913aacecd71ea7024758f1d50c2598`의 캐릭터/회귀 3개 파일 재사용: 실제 GLB 7200 checks, PC/mobile avatar/wardrobe 및 E/터치 승하차, server regression, Pages 성공(QA 48277633484, Pages 48277633507). 기존 DGIST avatar/browser 및 Three/loader/남녀 anims GLB/player/net blob이 donor 수정 전과 동일함을 확인. 후보 JS 3개 구문 통과. DGIST 전용 starter-entry, campus-tales, traffic 및 server 변경과 모든 기존 검사 보존. 신규 자체 CI/Pages, 실제 공개 화면, 실기기 FPS 및 실서버 다중 접속 미검증.
